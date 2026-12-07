@@ -1,5 +1,5 @@
 /* Service worker: aplikasi tetap terbuka saat sinyal lemah (data terakhir dari cache). */
-const CACHE = 'jiat-v3.6';
+const CACHE = 'jiat-v3.8';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
